@@ -1,0 +1,11 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace WebApplication7.DTOs;
+
+public record PostRequest(
+    [MaxLength(50)] string Name,
+    float Weight,
+    int Warranty,
+    DateTime CreatedAt,
+    int Stock
+);
